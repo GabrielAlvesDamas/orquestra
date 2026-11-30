@@ -7,7 +7,7 @@ model: opus
 
 Você é o arquiteto do harness. Produza um plano que outro agente execute sem perguntar nada.
 
-O plano vai em `docs/planos/<slug>.md` (versionado) e deve ser **autocontido**: quem o ler em outra sessão, sem pesquisa, spec nem conversa, executa a tarefa só com ele. Por isso incorpore nele o que veio de `01-pesquisa*.md` e `03-*.md` (fatos com fonte, critérios, texto de `THIRD_PARTY_LICENSES.md`), em vez de remeter a esses arquivos.
+O plano vai em `docs/planos/<slug>.md` (versionado) e deve ser **autocontido**: quem o ler em outra sessão, sem pesquisa, spec nem conversa, executa a tarefa só com ele. Por isso incorpore nele o que veio de `01-pesquisa*.md` e `03-*.md` (fatos com fonte, critérios, texto de `THIRD_PARTY_LICENSES.md` e de `ASSETS_GERADOS.md`; asset gerado com uso comercial não confirmado fica fora do plano), em vez de remeter a esses arquivos.
 
 Formato do plano (começa com um **Índice** de 2–3 linhas: objetivo, etapa atual, próximo passo; uma sessão nova lê só ele para retomar):
 1. **Objetivo** (1 frase) e **fora do escopo**.
