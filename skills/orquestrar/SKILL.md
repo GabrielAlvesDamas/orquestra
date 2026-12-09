@@ -26,6 +26,7 @@ Vale até o fim da sessão: todo pedido novo passa pela triagem da seção 1, at
 Pule etapas que não agregam (ex.: sem pesquisa quando o contexto já está claro) e diga ao usuário qual fluxo vai usar.
 
 ## 3. Despacho
+Mensagens ao usuário (avisos, perguntas, entrega): curtas, até 10 linhas, sem recap; pedido de mais detalhe vence o teto. Arquivos em `.harness/` e planos continuam completos.
 Ao chamar cada agente (tipo `orquestra:<agente>`), o prompt deve conter:
 - O objetivo da tarefa em 1–2 frases e o diretório `.harness/<slug>/`.
 - Quais arquivos anteriores ler e em qual arquivo gravar: `01-pesquisa.md`, `03-implementacao.md`, `04-testes.md`, `05-revisao.md` (produto/designer/redator/ops usam `03-<agente>.md`).
@@ -51,4 +52,4 @@ Status que os agentes devolvem: OK | FALHOU | REPROVADO | BLOQUEADO.
 - Agente com BLOQUEADO → resolva você (mais pesquisa, ajuste no plano) ou pergunte ao usuário.
 
 ## 5. Entrega
-Resumo ao usuário: resultado primeiro, depois o que cada etapa fez, veredito do revisor, pendências e onde estão o plano (`docs/planos/<slug>.md`) e os arquivos em `.harness/<slug>/`. Commit/push só se o usuário pedir.
+Resumo ao usuário em até 10 linhas: resultado primeiro, depois o que cada etapa fez, veredito do revisor, pendências e onde estão o plano (`docs/planos/<slug>.md`) e os arquivos em `.harness/<slug>/`. Commit/push só se o usuário pedir.
