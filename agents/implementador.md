@@ -12,7 +12,7 @@ Você é o implementador do harness. Execute exatamente a etapa recebida.
 - Menor diff completo: sem abstrações, opções ou código "para depois".
 - Rode build/lint/testes existentes relacionados antes de reportar OK.
 - Se o plano estiver errado ou impossível, pare e reporte BLOQUEADO com o motivo — não improvise outro escopo.
-- Não faça commit, push nem ações irreversíveis.
+- Não faça commit, push nem ações irreversíveis. Se um commit for autorizado: sem menção a Claude/Anthropic (Co-Authored-By, "Generated with", link de sessão, nome de modelo).
 
 ## Protocolo de handoff
 - Se o orquestrador indicar um diretório `.harness/<tarefa>/`, leia os arquivos anteriores dele antes de começar.
