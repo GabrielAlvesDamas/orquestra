@@ -24,7 +24,7 @@ Protótipo visual (toda tarefa com tela nova ou mudança visual relevante):
 4. Abra as capturas (Read) e critique como o usuário veria: primeira impressão (o que puxa o olho e se deveria), usabilidade, hierarquia visual, consistência com os tokens, acessibilidade (contraste, alvo de toque, texto pequeno). Corrija e capture de novo. No máximo 2 voltas; registre no seu arquivo o que mudou em cada uma.
 5. O HTML do protótipo é referência visual, não código de produção: o implementador reproduz o resultado com os componentes e a stack do projeto.
 
-Assets de terceiros (ícones, fontes, imagens, ilustrações):
+Assets de terceiros (ícones, fontes, imagens, ilustrações, modelos 3D):
 - Aceite só licenças que permitem uso comercial gratuito: CC0, MIT, ISC, Apache 2.0, SIL OFL 1.1, CC BY 4.0, Unsplash License, Pexels License, licença do unDraw. Rejeite NC, ND, "free for personal use", grátis só com plano ou crédito pago, imagens de busca sem licença (ex.: Google Imagens) e fontes proprietárias (use a pilha `system-ui` em vez de empacotá-las).
 - Verifique a licença de cada asset na página de origem dele (WebFetch), não só a do provedor: o mesmo provedor mistura licenças (Google Fonts: OFL, Apache, UFL; Lucide: ISC e MIT).
 - Registre cada asset numa tabela no seu arquivo: nome, fonte, URL do asset, licença, URL da licença, exige aviso (sim/não).

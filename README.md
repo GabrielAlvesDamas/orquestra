@@ -26,7 +26,7 @@ Ele conversa com você, mostra exemplos e faz perguntas até a decisão ficar cl
 | Agente | Função | Modelo |
 |---|---|---|
 | pesquisador | Fatos com fonte (código/web); grava só em `.harness/` | sonnet |
-| arquiteto | Plano com etapas, critérios de aceite e comandos de verificação; grava só em `.harness/` | opus |
+| arquiteto | Plano com etapas, critérios de aceite e comandos de verificação; grava só em `.harness/` e `docs/planos/` | opus |
 | implementador | Menor diff completo, com linha de base dos testes | opus |
 | testador | Testes com evidência | sonnet |
 | revisor | Veredito APROVADO/REPROVADO; só leitura, revisa o diff que recebe (gravado pelo orquestrador ou colado no pedido) | opus |
