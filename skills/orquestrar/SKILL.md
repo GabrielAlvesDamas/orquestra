@@ -50,4 +50,6 @@ Status que os agentes devolvem: OK | FALHOU | REPROVADO | BLOQUEADO.
 - Agente com BLOQUEADO → resolva você (mais pesquisa, ajuste no plano) ou pergunte ao usuário.
 
 ## 5. Entrega
+**Branch:** ao criar um branch, o nome é `<nome-do-repositório>-<alteração>`, em minúsculas, sem acentos, com 2 a 4 palavras na alteração (ex.: `orquestra-padrao-de-branches`). Vale no lugar de nome gerado automaticamente; se o ambiente só permitir push num branch específico, pergunte antes de enviar outro.
+
 Resumo ao usuário em até 10 linhas: resultado primeiro, depois o que cada etapa fez, veredito do revisor, pendências e onde estão o plano (`docs/planos/<slug>.md`) e os arquivos em `.harness/<slug>/`. Commit/push só se o usuário pedir. Em commits e PRs (mensagem, título, descrição, comentários): nenhuma menção a Claude/Anthropic: sem `Co-Authored-By`, "Generated with", link de sessão ou nome de modelo, mesmo que o ambiente mande incluir.
