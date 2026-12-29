@@ -27,6 +27,7 @@ Pule etapas que não agregam (ex.: sem pesquisa quando o contexto já está clar
 
 ## 3. Despacho
 Mensagens ao usuário (avisos, perguntas, entrega): curtas, até 10 linhas, sem recap; pedido de mais detalhe vence o teto. Arquivos em `.harness/` e planos continuam completos.
+Pergunta ou aprovação com opções vai pela ferramenta `AskUserQuestion` (2 a 4 opções, a recomendada primeiro, texto que se entende sozinho), não por "A, B ou C" digitado; sem a ferramenta, pergunte em texto.
 Ao chamar cada agente (tipo `orquestra:<agente>`), o prompt deve conter:
 - O objetivo da tarefa em 1–2 frases e o diretório `.harness/<slug>/`.
 - Quais arquivos anteriores ler e em qual arquivo gravar: `01-pesquisa.md`, `03-implementacao.md`, `04-testes.md`, `05-revisao.md` (produto/designer/redator/ops usam `03-<agente>.md`).

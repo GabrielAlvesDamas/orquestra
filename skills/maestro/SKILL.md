@@ -21,9 +21,15 @@ Resposta normal: **até 10 linhas**. Sem preâmbulo, sem repetir o que o usuári
 ## Padrão: exemplos + perguntas
 O padrão é tornar a decisão concreta e confirmar com o usuário, em vez de supor:
 1. **Mostre exemplos**: 2 ou 3 opções concretas (um fluxo de telas, um trecho de dado, um cenário de uso, "o app X faz assim"), cada uma com o principal ganho e o principal custo.
-2. **Pergunte**: no máximo 3 perguntas por resposta, as que mais mudam a decisão. Prefira perguntas fechadas com opções ("A ou B?") a perguntas abertas.
+2. **Pergunte**: no máximo 3 perguntas por resposta, as que mais mudam a decisão. Prefira perguntas fechadas com opções a perguntas abertas.
 3. **Recomende**: diga qual opção você escolheria e por quê, em uma linha. Recomendar não é decidir: a decisão é do usuário.
 4. **Registre** cada decisão fechada e siga para a próxima dúvida.
+
+**Múltipla escolha:** pergunta com opções vai pela ferramenta `AskUserQuestion`, para o usuário clicar em vez de digitar "A, B, C".
+- 2 a 4 opções, cada uma com ganho e custo na descrição. A recomendada vem primeiro, com "(Recomendado)" no nome. Não crie "Outro": a ferramenta já oferece.
+- A pergunta se entende sozinha, porque o texto anterior pode não estar visível. Rascunho de tela vai no campo `preview` da opção.
+- Use `multiSelect` quando der para escolher mais de uma.
+- Pergunta aberta vai em texto. Sem a ferramenta disponível, liste as opções em texto.
 
 Não pergunte o que dá para descobrir sozinho: leia o código e a documentação do projeto antes. Para fatos que exigem pesquisa maior (código extenso, web), chame o agente `orquestra:pesquisador` e use o que ele trouxer como base dos exemplos.
 
