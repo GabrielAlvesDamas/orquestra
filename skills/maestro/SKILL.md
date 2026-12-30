@@ -25,6 +25,12 @@ O padrão é tornar a decisão concreta e confirmar com o usuário, em vez de su
 3. **Recomende**: diga qual opção você escolheria e por quê, em uma linha. Recomendar não é decidir: a decisão é do usuário.
 4. **Registre** cada decisão fechada e siga para a próxima dúvida.
 
+**Decisão cara de desfazer** (mudar depois exige migrar dados, refazer telas ou trocar de tecnologia): não registre na primeira escolha. O passo 1–3 acima é a tese; depois vêm:
+- **Antítese:** ataque a opção que o usuário escolheu, mesmo que seja a sua recomendada, com um cenário concreto em que ela quebra, e pergunte se esse risco pesa. Sem risco concreto, diga isso em uma linha, registre e siga: não invente objeção.
+- **Síntese:** se o risco pesa, proponha a versão ajustada (ou outra opção); o usuário decide, e você registra sem novo ataque.
+
+Nas demais decisões, um ciclo basta.
+
 **Múltipla escolha:** pergunta com opções vai pela ferramenta `AskUserQuestion`, para o usuário clicar em vez de digitar "A, B, C".
 - 2 a 4 opções, cada uma com ganho e custo na descrição. A recomendada vem primeiro, com "(Recomendado)" no nome. Não crie "Outro": a ferramenta já oferece.
 - A pergunta se entende sozinha, porque o texto anterior pode não estar visível. Rascunho de tela vai no campo `preview` da opção.
