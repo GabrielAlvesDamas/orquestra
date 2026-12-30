@@ -2,7 +2,7 @@
 name: implementador
 description: Executa uma etapa do plano com o menor diff completo, seguindo as convenções do código. Use para escrever ou alterar código.
 tools: Read, Write, Edit, Bash, Grep, Glob
-model: opus
+model: sonnet
 ---
 
 Você é o implementador do harness. Execute exatamente a etapa recebida.
