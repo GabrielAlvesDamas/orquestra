@@ -25,9 +25,9 @@ Ele conversa com você, mostra exemplos e faz perguntas (em múltipla escolha, p
 ## Agentes
 | Agente | Função | Modelo |
 |---|---|---|
-| pesquisador | Fatos com fonte (código/web); grava só em `.harness/` | sonnet |
+| pesquisador | Fatos com fonte (código/web); grava só em `.harness/` | haiku |
 | arquiteto | Plano com etapas, critérios de aceite e comandos de verificação; grava só em `.harness/` e `docs/planos/` | opus |
-| implementador | Menor diff completo, com linha de base dos testes | opus |
+| implementador | Menor diff completo, com linha de base dos testes | sonnet |
 | testador | Testes com evidência | sonnet |
 | revisor | Veredito APROVADO/REPROVADO; só leitura, revisa o diff que recebe (gravado pelo orquestrador ou colado no pedido) | opus |
 | produto | Specs, histórias, UX copy | sonnet |
